@@ -136,3 +136,14 @@ a{
     color: #0e1242;
     text-decoration: none;
 }
+hr{
+    border: 0.1px solid #0e124270;
+}
+footer{
+    padding: 20px 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    font-style: bold;
+    color: #0e1242;
+ }

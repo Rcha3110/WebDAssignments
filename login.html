@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="login.css">
 </head>
 <body>
     <header>
@@ -12,19 +13,28 @@
     <hr>
     <form action="#">
         <fieldset>
-            <legend>Login</legend>
+            <legend>Log-In</legend>
+            <div class="username">
             <label for="username">Username: </label><br>
-            <input type="text" name="username" placeholder="Enter Username" required><br><br>
+            <input id="username" type="text" name="username" placeholder="Enter Username" required>
+            </div>
+            <br>
+            <div class="password">
             <label for="password">Password: </label><br>
-            <input type="password" name="password" placeholder="Enter Password" required> <br>
-            <a href="password.html">Forgot Password?</a><br><br>
+            <input id="password" type="password" name="password" placeholder="Enter Password" required> 
+            </div>
+            <div id="forgpass">
+            <a href="password.html">Forgot Password?</a>
+            </div>
+            <br><br>
             <button type="submit">Log-In</button>
+            <br>
             <p>Don't have account? <a href="signup.html">Click Here</a> to create one!</p>
         </fieldset>
     </form>
     <hr>
     <footer>
-        <center><h4>copyrights 2026. All rights are reserved.</h4></center>
+        <center><h4>&copy; copyrights 2026. All rights are reserved.</h4></center>
     </footer>
 </body>
 </html>

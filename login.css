@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4F0EB;
+}
+header h1{
+    padding: 20px 10px;
+    /* margin: 2%; */
+    color: #D5B0B0;
+    background-color:#3B3B5E;
+    border: 1px solid #D5B0B0;
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 50px;
+}
+form{
+    margin: 100px;
+    display: flex;
+    justify-content: center;
+}
+fieldset{
+    color: #1A1D46;
+    border: 1.5px solid #D5B0B0;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(26, 29, 70, 0.06);
+    padding: 32px 36px;
+}
+legend{
+    border-radius:5px;
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    margin: 0 auto;
+    padding: 0px 10px;
+}
+.username label, .password label{
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: #1a1d46;
+}
+
+.username input, .password input{
+    margin-top: 6px;
+    padding: 12px 14px;
+    width: 100%;
+    border: 1px solid #3B3B5E;
+    border-radius: 3px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #F4F0EB;
+}
+.username input:focus,
+.password input:focus {
+  outline: none;
+  background-color: #FFFFFF;
+  border-color: #3B3B5E;
+  box-shadow: 0 0 0 3px rgba(59, 59, 94, 0.15);
+}
+
+#forgpass{
+    display: block;
+    text-align: right;
+    margin-top: 6px;
+}
+
+#forgpass a{
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    font-style: normal;
+    margin-top: 6px;
+    color: #0e1242;
+    text-decoration: none;
+}
+#forgpass a:hover{
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    font-style: normal;
+    margin-top: 6px;
+    color: #3b3b5e;
+    text-decoration: underline;
+}
+
+button{
+    padding: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 17px;
+    background-color:  #D5B0B0;
+    color: #1A1D46;
+    border-style: none;
+    border-radius: 3px;
+}
+
+button:hover{
+    padding: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 17px;
+    background-color:  #9e8282;
+    color: #1A1D46;
+    border-style: none;
+    border-radius: 3px;
+}
+p{
+    text-align: center;
+    margin-top: 16px;
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    color: #1A1D46;
+}
+
+a{
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    font-style: bold;
+    margin-top: 6px;
+    color: #0e1242;
+    text-decoration: none;
+}
